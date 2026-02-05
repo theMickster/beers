@@ -79,6 +79,9 @@
         "development": {
           "buildTarget": "beers-web:build:development"
         }
+      },
+      "readyWhen": {
+        "signal": true
       }
     },
     "test": {
@@ -90,6 +93,10 @@
     "serve-static": {
       "continuous": true,
       "executor": "@nx/web:file-server",
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"],
       "options": {
         "buildTarget": "beers-web:build",
         "staticFilePath": "dist/apps/beers-web/browser",
