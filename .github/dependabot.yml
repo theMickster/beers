@@ -25,3 +25,15 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+  - package-ecosystem: "docker"
+    directory: "/api/src/Beers.API"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
