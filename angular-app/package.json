@@ -25,7 +25,7 @@
     "daisyui": "^5.5.19",
     "express": "^4.21.2",
     "rxjs": "~7.8.0",
-    "zone.js": "0.16.3"
+    "zone.js": "0.16.4"
   },
   "devDependencies": {
     "@analogjs/vite-plugin-angular": "2.9.2",
