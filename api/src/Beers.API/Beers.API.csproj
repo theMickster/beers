@@ -23,8 +23,8 @@
 		<PackageReference Include="Microsoft.ApplicationInsights" Version="3.2.0" />
 		<PackageReference Include="Microsoft.ApplicationInsights.AspNetCore" Version="3.2.0" />
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
-		<PackageReference Include="Microsoft.AspNetCore.JsonPatch" Version="10.0.15" />
-		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.15" />
+		<PackageReference Include="Microsoft.AspNetCore.JsonPatch" Version="10.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
 		<PackageReference Include="Microsoft.Azure.Cosmos" Version="3.64.0" />
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.15" />
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
