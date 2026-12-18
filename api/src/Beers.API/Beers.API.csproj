@@ -30,7 +30,7 @@
 		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
 		<!-- Pins a transitive dependency (GHSA-jhxf-6qff-p2jg). Remove once Microsoft.IdentityModel.Tokens raises its floor. -->
 		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
-		<PackageReference Include="Microsoft.Extensions.Logging.AzureAppServices" Version="10.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Logging.AzureAppServices" Version="11.0.1" />
 		<PackageReference Include="Microsoft.Identity.Web" Version="4.19.0" />
 		<PackageReference Include="Microsoft.Identity.Web.UI" Version="4.19.0" />
 		<PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
